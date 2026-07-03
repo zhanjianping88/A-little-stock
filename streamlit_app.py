@@ -19,6 +19,7 @@ from small_cap_stock.utils import configure_logging
 
 
 st.set_page_config(page_title="A股小市值选股", layout="wide")
+st.caption("公众号：剑平的财富自由")
 st.title("A股小市值选股")
 
 market_cap_limit = st.number_input("市值上限（亿元）", min_value=1.0, value=20.0, step=1.0)
