@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "small-cap-stock-selector"
+version = "0.1.0"
+description = "Plugin-based A-share small-cap stock selector powered by EastMoney public data"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "openpyxl>=3.1.5",
+  "pandas>=2.2.2",
+  "requests>=2.32.3",
+  "streamlit>=1.46.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+small-cap-selector = "small_cap_stock.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
